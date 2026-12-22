@@ -6,28 +6,28 @@
 <line x1="28" y1="50" x2="852" y2="50" stroke="#16242e"/>
 <text x="28" y="82" font-size="12" fill="#c8d6dc">HTML</text>
 <line x1="180" y1="78" x2="770" y2="78" stroke="#16242e" stroke-width="2"/>
-<line x1="180" y1="78" x2="650.4" y2="78" stroke="#00e5ff" stroke-width="2"/>
-<text x="852" y="82" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">79.7 %</text>
+<line x1="180" y1="78" x2="666.6" y2="78" stroke="#00e5ff" stroke-width="2"/>
+<text x="852" y="82" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">82.5 %</text>
 <text x="28" y="112" font-size="12" fill="#c8d6dc">Python</text>
 <line x1="180" y1="108" x2="770" y2="108" stroke="#16242e" stroke-width="2"/>
-<line x1="180" y1="108" x2="235.5" y2="108" stroke="#d4af37" stroke-width="2"/>
-<text x="852" y="112" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">9.4 %</text>
+<line x1="180" y1="108" x2="231.0" y2="108" stroke="#d4af37" stroke-width="2"/>
+<text x="852" y="112" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">8.7 %</text>
 <text x="28" y="142" font-size="12" fill="#c8d6dc">TypeScript</text>
 <line x1="180" y1="138" x2="770" y2="138" stroke="#16242e" stroke-width="2"/>
-<line x1="180" y1="138" x2="230.4" y2="138" stroke="#c8d6dc" stroke-width="2"/>
-<text x="852" y="142" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">8.5 %</text>
+<line x1="180" y1="138" x2="221.2" y2="138" stroke="#c8d6dc" stroke-width="2"/>
+<text x="852" y="142" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">7.0 %</text>
 <text x="28" y="172" font-size="12" fill="#c8d6dc">Swift</text>
 <line x1="180" y1="168" x2="770" y2="168" stroke="#16242e" stroke-width="2"/>
-<line x1="180" y1="168" x2="183.8" y2="168" stroke="#c8d6dc" stroke-width="2"/>
-<text x="852" y="172" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">0.6 %</text>
+<line x1="180" y1="168" x2="183.1" y2="168" stroke="#c8d6dc" stroke-width="2"/>
+<text x="852" y="172" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">0.5 %</text>
 <text x="28" y="202" font-size="12" fill="#c8d6dc">Cuda</text>
 <line x1="180" y1="198" x2="770" y2="198" stroke="#16242e" stroke-width="2"/>
-<line x1="180" y1="198" x2="182.6" y2="198" stroke="#c8d6dc" stroke-width="2"/>
+<line x1="180" y1="198" x2="182.1" y2="198" stroke="#c8d6dc" stroke-width="2"/>
 <text x="852" y="202" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">0.4 %</text>
 <text x="28" y="232" font-size="12" fill="#c8d6dc">C++</text>
 <line x1="180" y1="228" x2="770" y2="228" stroke="#16242e" stroke-width="2"/>
-<line x1="180" y1="228" x2="182.3" y2="228" stroke="#c8d6dc" stroke-width="2"/>
-<text x="852" y="232" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">0.4 %</text>
+<line x1="180" y1="228" x2="181.8" y2="228" stroke="#c8d6dc" stroke-width="2"/>
+<text x="852" y="232" font-size="12" fill="#8199a6" text-anchor="end" style="font-variant-numeric:tabular-nums">0.3 %</text>
 <line x1="28" y1="264" x2="852" y2="264" stroke="#16242e"/>
-<text x="28" y="284" font-size="10" fill="#8199a6">Quelle: GitHub GraphQL contributionsCollection · Stand 2026-12-21 UTC</text>
+<text x="28" y="284" font-size="10" fill="#8199a6">Quelle: GitHub GraphQL contributionsCollection · Stand 2026-12-22 UTC</text>
 </svg>
